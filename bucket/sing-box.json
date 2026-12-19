@@ -1,5 +1,5 @@
 {
-    "version": "1.15.0-beta.1",
+    "version": "1.15.0-beta.2",
     "description": "The universal proxy platform.",
     "homepage": "https://sing-box.sagernet.org",
     "license": {
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.1/sing-box-1.15.0-beta.1-windows-amd64.zip",
-            "extract_dir": "sing-box-1.15.0-beta.1-windows-amd64",
-            "hash": "9a851c98a1e85f3bd19248c2a1f080c423632d0a92c1860d45117164aec3232f"
+            "url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.2/sing-box-1.15.0-beta.2-windows-amd64.zip",
+            "extract_dir": "sing-box-1.15.0-beta.2-windows-amd64",
+            "hash": "09c184ca0df15f933e9cbcf2b8f31778d9fb95459c2215a32fe7bab9369eddc4"
         }
     },
     "bin": "sing-box.exe",
